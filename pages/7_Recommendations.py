@@ -50,7 +50,7 @@ RECS = [
          implication="Rework in document verification consumes capacity and pushes claims past the 15-day reimbursement SLA.",
          action="A completeness checklist at intake (hospital desk and customer upload), with first-pass completeness tracked by hospital, TPA and channel.",
          outcome=f"Simulation: cutting the query rate from {A.first_query_rate_pct:.0f}% to {D.first_query_rate_pct:.0f}% lowers the peak doc-verification backlog "
-                 f"from {A.doc_verification_peak_backlog:,.0f} to {D.doc_verification_peak_backlog:,.0f} claims and raises estimated 30-day settlement "
+                 f"from {A.doc_verification_peak_backlog:,.0f} to {D.doc_verification_peak_backlog:,.0f} claims ({100*(D.doc_verification_peak_backlog/A.doc_verification_peak_backlog-1):.0f}%), cuts extra hires from +{A.additional_staff_required:.0f} to +{D.additional_staff_required:.0f} FTE, and raises estimated 30-day settlement "
                  f"from {A.est_pct_settled_within_30_days_excl_queue}% to {D.est_pct_settled_within_30_days_excl_queue}%. KPI: first-pass completeness %, queries per claim.",
          limits="The query effect is from synthetic data. Pilot with a few hospitals and compare against a control group before rollout."),
     dict(title="2. Plan staffing on the inflow forecast, not last quarter's volume", origins=["SYNTHETIC", "MODEL", "SIMULATED"],

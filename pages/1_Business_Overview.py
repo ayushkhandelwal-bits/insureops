@@ -64,12 +64,24 @@ with c2:
 
 st.markdown("---")
 st.markdown("#### Key findings")
+import pandas as pd  # noqa: E402
+from config import PROCESSED  # noqa: E402
+_sc = pd.read_csv(PROCESSED / "capacity_scenarios.csv")
+A, D = _sc.iloc[0], _sc.iloc[3]
+_fm = pd.read_csv(PROCESSED / "forecast_metrics.csv")
+fbest = _fm[(_fm.data_origin == "SYNTHETIC") & (_fm.frequency == "monthly")].sort_values("MAE").iloc[0]
+pct = lambda a, b: 100 * (b - a) / a  # noqa: E731
+growth = pct(dev.new_claims.iloc[0], last.new_claims)
 amt_over1 = 100 - age_a[(age_a.fiscal_year == fy) & (age_a.ageing_bucket == "1. < 1 month")].share_pct.iloc[0]
 chl = ch[ch.fiscal_year == fy].set_index("handling")
 st.markdown(
+    f"- **[REAL]** New health claims grew **{growth:.0f}%** from FY {dev.fiscal_year.iloc[0]} to FY {fy} ({dev.new_claims.iloc[0]/1e5:,.1f} → {last.new_claims/1e5:,.1f} lakh).\n"
     f"- **[REAL]** {over1:.1f}% of year-end outstanding claims are over a month old by count, but **{amt_over1:.1f}% by amount**: older claims are larger.\n"
     f"- **[REAL]** TPAs handle {chl.loc['TPA','share_of_new_claims_pct']:.0f}% of claims. {chl.loc['TPA','paid_within_1_month_pct']:.1f}% of TPA-handled paid claims "
     f"were paid within a month, against {chl.loc['Direct','paid_within_1_month_pct']:.1f}% handled directly (association, not cause).\n"
     f"- **[REAL]** Deductions (₹{last.disallowed_amount_cr:,.0f} cr) are larger than repudiations (₹{last.repudiated_amount_cr:,.0f} cr).\n"
     "- **[SYNTHETIC]** In Insurer X, incomplete documents are the main driver of delay, and Document Verification is the constrained stage (see *Operational Process Analysis*).\n"
-    "- **[SIMULATED]** Planning staff on last quarter's volume leaves a backlog in the monsoon peak. A document completeness check at intake reduces it (see *Forecasting & Capacity*).")
+    f"- **[MODEL]** The monthly inflow forecast is {-fbest.MAE_vs_best_baseline_pct:.1f}% more accurate (MAE) than the best simple baseline on a 12-month hold-out (MAPE {fbest.MAPE_pct:.1f}%).\n"
+    f"- **[SIMULATED]** A document completeness check at intake (query rate {A.first_query_rate_pct:.1f}% → {D.first_query_rate_pct:.0f}%) cuts the peak document-verification backlog by "
+    f"**{pct(A.doc_verification_peak_backlog, D.doc_verification_peak_backlog):.0f}%** and days above 2 days of backlog by **{pct(A.days_with_backlog_over_2_days, D.days_with_backlog_over_2_days):.0f}%**, "
+    f"with {pct(A.additional_staff_required, D.additional_staff_required):.0f}% fewer extra hires (+{D.additional_staff_required:.0f} vs +{A.additional_staff_required:.0f} FTE). See *Forecasting & Capacity*.")

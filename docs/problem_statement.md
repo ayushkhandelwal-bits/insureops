@@ -18,7 +18,7 @@ InsureOps demonstrates this with real IRDAI aggregates for (a) and a clearly lab
 
 | # | Evidence | Type | Source |
 |---|---|---|---|
-| 1 | New health claims 92 lakh (2015-16) → 352 lakh (2024-25) | Derived from primary | IRDAI Handbook T66 |
+| 1 | New health claims 97.5 lakh (2014-15) → 351.9 lakh (2024-25), +261% | Derived from primary | IRDAI Handbook T66 |
 | 2 | 1-hour / 3-hour cashless SLAs, 15-day reimbursement, bank rate + 2% delay interest | Regulation | IRDAI Master Circulars May & Sep 2024 |
 | 3 | 14% of year-end outstanding claims older than 1 month; ~53,000 older than 6 months (from last requirement) | Derived from primary | T66 |
 | 4 | 68% of claims handled through TPAs; TPA-handled claims less often paid within a month (82% vs 98%) — association only | Derived from primary | T66 |

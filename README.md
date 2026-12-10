@@ -8,6 +8,21 @@ A decision-support prototype for health-insurance claims operations in India. It
 
 Everything runs locally and uses only free tools. The AI assistant uses the Google Gemini free tier if you add a key, and a built-in rule engine if you do not.
 
+## Headline results
+
+| Result | Value | Type |
+|---|---|---|
+| Growth in new health claims, FY 2014-15 → FY 2024-25 | **+261%** (97.5 → 351.9 lakh) | REAL (IRDAI) |
+| Outstanding claims older than 1 month, FY 2024-25 | **14.1%** by count, **22.3%** by amount | REAL (IRDAI) |
+| Paid within 1 month: TPA vs direct (TPAs handle 68% of claims) | **82.2% vs 98.4%** | REAL (IRDAI) |
+| Monthly inflow forecast vs best simple baseline (12-month hold-out) | **22.7% lower error**, MAPE 8.2% | MODEL |
+| Intake completeness check: peak document-verification backlog | **−73%** (1,554 → 417 claims) | SIMULATED |
+| Intake completeness check: days with backlog above 2 days of capacity | **−90%** (48 → 5 days) | SIMULATED |
+| Intake completeness check: extra staff needed for Apr–Sep peak | **−29%** (+7 → +5 FTE) | SIMULATED |
+| AI assistant tests (incl. 10 SQL attacks, 5 required refusals) | **38/38 pass** | TEST |
+
+Simulated results come from a fictional insurer and show the method, not a measured outcome. Calculations: `docs/findings.md` §6.
+
 ## Quick start
 
 ```bash
