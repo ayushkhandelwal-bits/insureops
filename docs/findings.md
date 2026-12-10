@@ -79,3 +79,23 @@ Every number below comes from code in this repository (`src/analytics.py`, `src/
 5. **Ask TPAs for stage-level data** (or use NHCX messages) so the R5 gap can be explained rather than just observed.
 
 What these recommendations cannot claim: industry-wide savings, causal effects of TPAs, or reasons for repudiation and deduction, which IRDAI does not publish.
+
+## 6. Headline results (percentages, for summaries)
+
+Computed from `data/processed/capacity_scenarios.csv`, `forecast_metrics.csv` and Table 66. The label after each line says what kind of number it is.
+
+| Result | Value | Calculation | Type |
+|---|---|---|---|
+| Growth in new health claims, FY15 → FY25 | +261% (97.5 → 351.9 lakh) | (351.85 − 97.46) / 97.46 | REAL |
+| Outstanding claims older than 1 month, FY25 | 14.1% by count, 22.3% by amount | IRDAI ageing buckets | REAL |
+| Paid within 1 month: TPA vs direct, FY25 | 82.2% vs 98.4% (TPAs handle 68% of claims) | T66 by handler | REAL |
+| Forecast error vs best baseline (12-month hold-out) | 22.7% lower MAE (221.5 vs 286.8); MAPE 8.2% | Holt-Winters vs seasonal naive | MODEL (synthetic series) |
+| Intake completeness check (query rate 27.7% → 15%) vs normal conditions: peak document-verification backlog | −73% (1,554 → 417 claims; 9.3 → 2.5 days of capacity) | Scenario D vs A | SIMULATED |
+| Same: days with backlog above 2 days of capacity | −90% (48 → 5 of 183 days) | Scenario D vs A | SIMULATED |
+| Same: total backlog at end of horizon | −42% (2,851 → 1,664) | Scenario D vs A | SIMULATED |
+| Same: extra staff needed | −29% (+7 → +5 FTE) | Scenario D vs A | SIMULATED |
+| Same: estimated claims settled within 30 days | +3.9 pp (91.4% → 95.3%) | query-mix model | SIMULATED |
+| +20% claims inflow vs normal: peak backlog | +267% (1,554 → 5,699); staff need 39 → 45 FTE | Scenario B vs A | SIMULATED |
+| AI assistant test suite | 38 / 38 pass (100%), incl. 10 SQL attacks and 5 required refusals | tests/test_ai_assistant.py | TEST |
+
+Simulated results come from a model of a fictional insurer. They show the size of effect the method can detect, not a measured outcome at a real insurer.
