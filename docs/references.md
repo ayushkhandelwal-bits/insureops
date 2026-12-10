@@ -1,0 +1,23 @@
+# References
+
+Accessed 10 Dec 2026 unless stated. "Primary" = regulator, government or the company itself.
+
+| # | Source | Date / period | Type | Used for |
+|---|---|---|---|---|
+| 1 | IRDAI, *Handbook on Indian Insurance Statistics 2024-25* (zip of Excel tables). https://irdai.gov.in/handbook-of-indian-insurance | Posted 03-02-2026; data FY 2015-16 → 2024-25 | Primary | Tables 53, 58, 62, 66, 72, 77; all [D] figures |
+| 2 | IRDAI, Master Circular on Health Insurance Business (doc. ID 4942918 on irdai.gov.in), as summarised by WTW: https://www.wtwco.com/en-in/insights/2024/06/irdai-new-norms-enhancements-in-cashless-facilities-and-claim-settlements | Circular 29 May 2024; article 10 Jun 2024 | Primary (via advisory summary) | 1-hour / 3-hour cashless SLAs, document collection, 100% cashless aim |
+| 3 | Business Today, "IRDAI sets 3-hour time limit…" https://www.businesstoday.in/personal-finance/insurance/story/health-insurance-irdai-sets-3-hour-time-limit-for-insurers-to-clear-cashless-claims-details-here-431354-2024-05-29 | 29 May 2024 | Secondary news | Corroborates [2] |
+| 4 | Legal500 / Mondaq, "IRDAI's update on turnaround times for insurance companies" https://www.legal500.com/intelligence/india/insurance/irdai's-update-on-turnaround-times-for-insurance-companies ; Regulations PDF: https://financialservices.gov.in/beta/sites/default/files/2024-11/IRDAI%20(Protection%20of%20%20Policyholder's%20Interests,%20operations%20and%20allied%20matters%20of%20insurers)%20Regulations,%202024.pdf | PPHI Master Circular 5 Sep 2024; article 29 Oct 2024 | Legal analysis of primary | 15-day reimbursement TAT, bank rate + 2% interest, grievance TATs |
+| 5 | Insurance Business Asia, "IRDAI cannot explain why health insurance claims go unpaid" https://www.insurancebusinessmag.com/asia/news/life-insurance/irdai-cannot-explain-why-health-insurance-claims-go-unpaid-583814.aspx (reporting Lok Sabha reply of 24 Jul 2026, Bima Bharosa and CIO data) | 27 Jul 2026; FY 2024-25 | Secondary reporting of parliamentary reply | 87/8/5% split, grievances, Ombudsman, no rejection-reason data |
+| 6 | Dataful, dataset 21027 https://dataful.in/datasets/21027/ | Updated 05 Aug 2026 | Republisher of [1] | Metadata check only |
+| 7 | Outlook Money, "IRDAI 2024-25 annual report: health premiums cross ₹1.27 lakh crore" https://www.outlookmoney.com/insurance/irdai-2024-25-annual-report-health-premiums-cross-rs-127-lakh-crore-mark | 31 Dec 2025; FY 2024-25 | Secondary reporting of IRDAI Annual Report | Premium, ICR, market split. **To verify against the Annual Report PDF in Phase 2** |
+| 8 | Outlook Money, LocalCircles survey https://www.outlookmoney.com/personal-finance/premiums-rising-fast-but-health-insurance-claims-still-test-patients-patience-localcircles-survey | 9 Mar 2026 | Survey (self-selected) | Customer experience, indicative only |
+| 9 | Digital Health News, "33 major health insurers join NHCX" https://www.digitalhealthnews.com/33-major-health-insurance-companies-boarded-nha-s-nhcx-platform | Updated 5 Feb 2025 | Secondary news | NHCX rationale (fragmented portals) |
+| 10 | Medi Assist, Q4 & FY25 earnings presentation https://mediassist.in/assets/pdf/investor-relations/mahs/disclosure-under-reg-30/earnings-ppt-q4-and-fy25-results.pdf | FY 2024-25 | Primary (company) | TPA scale (~8.9 mn claims), automation |
+| 11 | Guidewire ClaimCenter product page https://www.guidewire.com/products/core-products/insurancesuite/claimcenter-claims-management-software | Accessed Dec 2026 | Vendor | Competitor capability |
+| 12 | Celonis blog, Claims Management Control Center https://celonis.com/blog/minimize-insurance-claims-leakage-with-the-celonis-for-claims-management-control-center | 22 Jan 2025 | Vendor | Process mining capability |
+| 13 | Verint, Capacity planning in your back office https://www.verint.com/capacity-planning-in-your-back-office/ | Accessed Dec 2026 | Vendor (results are vendor-reported) | WFM / capacity planning capability |
+| 14 | IRDAI Sample Data page https://irdaindia.org/sampledata.html | Page dated 30 Jun 2026; files 404 | Primary (legacy) | Availability check |
+| 15 | GitHub: happyinsurance/india-health-insurance-claims; TaranSchlich/Robotic-Process-Automation---Process-Mining; jamiejamajam/motor-insurance-claims-analysis | Accessed Dec 2026 | Reference projects | Method ideas only |
+
+Not yet read in full and therefore not cited for figures: IRDAI Annual Report 2024-25 PDF, IRDAI Master Circular PDFs themselves (summaries used), McKinsey/Deloitte/EY/PwC reports. Phase 2 will replace secondary summaries of IRDAI documents with direct citations where the PDFs can be opened.

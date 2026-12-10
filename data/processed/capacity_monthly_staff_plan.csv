@@ -1,0 +1,121 @@
+month,department,incoming,workdays,staff,fte_required,gap_fte,scenario
+2026-04,Claims Approval,2552.0354983757898,24.0,5,5,0,A. Normal operating conditions
+2026-04,Document Verification,3639.0530653422634,24.0,13,13,0,A. Normal operating conditions
+2026-04,Medical Review,2552.0354983757898,24.0,11,11,0,A. Normal operating conditions
+2026-04,Settlement,2347.872658505727,24.0,3,3,0,A. Normal operating conditions
+2026-05,Claims Approval,2800.519291217912,23.5,5,5,0,A. Normal operating conditions
+2026-05,Document Verification,3993.3763921946884,23.5,13,15,2,A. Normal operating conditions
+2026-05,Medical Review,2800.519291217912,23.5,11,12,1,A. Normal operating conditions
+2026-05,Settlement,2576.477747920479,23.5,3,3,0,A. Normal operating conditions
+2026-06,Claims Approval,2935.978583067803,24.0,5,5,0,A. Normal operating conditions
+2026-06,Document Verification,4186.533404136398,24.0,13,15,2,A. Normal operating conditions
+2026-06,Medical Review,2935.978583067803,24.0,11,12,1,A. Normal operating conditions
+2026-06,Settlement,2701.100296422379,24.0,3,3,0,A. Normal operating conditions
+2026-07,Claims Approval,3210.4295411129146,25.0,5,6,1,A. Normal operating conditions
+2026-07,Document Verification,4577.884386830729,25.0,13,16,3,A. Normal operating conditions
+2026-07,Medical Review,3210.4295411129146,25.0,11,13,2,A. Normal operating conditions
+2026-07,Settlement,2953.5951778238814,25.0,3,4,1,A. Normal operating conditions
+2026-08,Claims Approval,3285.4257419362525,23.5,5,6,1,A. Normal operating conditions
+2026-08,Document Verification,4684.824574249316,23.5,13,17,4,A. Normal operating conditions
+2026-08,Medical Review,3285.4257419362525,23.5,11,14,3,A. Normal operating conditions
+2026-08,Settlement,3022.5916825813524,23.5,3,4,1,A. Normal operating conditions
+2026-09,Claims Approval,3749.6455138298284,24.0,5,7,2,A. Normal operating conditions
+2026-09,Document Verification,5346.774764588341,24.0,13,19,6,A. Normal operating conditions
+2026-09,Medical Review,3749.6455138298284,24.0,11,16,5,A. Normal operating conditions
+2026-09,Settlement,3449.673872723442,24.0,3,4,1,A. Normal operating conditions
+2026-04,Claims Approval,3062.4425980509477,24.0,5,6,1,B. Claims inflow +20%
+2026-04,Document Verification,4366.863678410717,24.0,13,16,3,B. Claims inflow +20%
+2026-04,Medical Review,3062.4425980509477,24.0,11,13,2,B. Claims inflow +20%
+2026-04,Settlement,2817.447190206872,24.0,3,4,1,B. Claims inflow +20%
+2026-05,Claims Approval,3360.623149461494,23.5,5,6,1,B. Claims inflow +20%
+2026-05,Document Verification,4792.051670633626,23.5,13,18,5,B. Claims inflow +20%
+2026-05,Medical Review,3360.623149461494,23.5,11,14,3,B. Claims inflow +20%
+2026-05,Settlement,3091.7732975045747,23.5,3,4,1,B. Claims inflow +20%
+2026-06,Claims Approval,3523.1742996813637,24.0,5,6,1,B. Claims inflow +20%
+2026-06,Document Verification,5023.840084963677,24.0,13,18,5,B. Claims inflow +20%
+2026-06,Medical Review,3523.1742996813637,24.0,11,15,4,B. Claims inflow +20%
+2026-06,Settlement,3241.3203557068546,24.0,3,4,1,B. Claims inflow +20%
+2026-07,Claims Approval,3852.515449335497,25.0,5,7,2,B. Claims inflow +20%
+2026-07,Document Verification,5493.461264196875,25.0,13,19,6,B. Claims inflow +20%
+2026-07,Medical Review,3852.515449335497,25.0,11,15,4,B. Claims inflow +20%
+2026-07,Settlement,3544.3142133886577,25.0,3,4,1,B. Claims inflow +20%
+2026-08,Claims Approval,3942.510890323503,23.5,5,7,2,B. Claims inflow +20%
+2026-08,Document Verification,5621.789489099179,23.5,13,21,8,B. Claims inflow +20%
+2026-08,Medical Review,3942.510890323503,23.5,11,17,6,B. Claims inflow +20%
+2026-08,Settlement,3627.110019097623,23.5,3,5,2,B. Claims inflow +20%
+2026-09,Claims Approval,4499.5746165957935,24.0,5,8,3,B. Claims inflow +20%
+2026-09,Document Verification,6416.129717506009,24.0,13,23,10,B. Claims inflow +20%
+2026-09,Medical Review,4499.5746165957935,24.0,11,19,8,B. Claims inflow +20%
+2026-09,Settlement,4139.608647268131,24.0,3,5,2,B. Claims inflow +20%
+2026-04,Claims Approval,2552.0354983757898,24.0,5,5,0,C. Processing capacity -15%
+2026-04,Document Verification,3639.0530653422634,24.0,13,16,3,C. Processing capacity -15%
+2026-04,Medical Review,2552.0354983757898,24.0,11,13,2,C. Processing capacity -15%
+2026-04,Settlement,2347.872658505727,24.0,3,4,1,C. Processing capacity -15%
+2026-05,Claims Approval,2800.519291217912,23.5,5,6,1,C. Processing capacity -15%
+2026-05,Document Verification,3993.3763921946884,23.5,13,17,4,C. Processing capacity -15%
+2026-05,Medical Review,2800.519291217912,23.5,11,14,3,C. Processing capacity -15%
+2026-05,Settlement,2576.477747920479,23.5,3,4,1,C. Processing capacity -15%
+2026-06,Claims Approval,2935.978583067803,24.0,5,6,1,C. Processing capacity -15%
+2026-06,Document Verification,4186.533404136398,24.0,13,18,5,C. Processing capacity -15%
+2026-06,Medical Review,2935.978583067803,24.0,11,15,4,C. Processing capacity -15%
+2026-06,Settlement,2701.100296422379,24.0,3,4,1,C. Processing capacity -15%
+2026-07,Claims Approval,3210.4295411129146,25.0,5,6,1,C. Processing capacity -15%
+2026-07,Document Verification,4577.884386830729,25.0,13,19,6,C. Processing capacity -15%
+2026-07,Medical Review,3210.4295411129146,25.0,11,15,4,C. Processing capacity -15%
+2026-07,Settlement,2953.5951778238814,25.0,3,4,1,C. Processing capacity -15%
+2026-08,Claims Approval,3285.4257419362525,23.5,5,7,2,C. Processing capacity -15%
+2026-08,Document Verification,4684.824574249316,23.5,13,20,7,C. Processing capacity -15%
+2026-08,Medical Review,3285.4257419362525,23.5,11,17,6,C. Processing capacity -15%
+2026-08,Settlement,3022.5916825813524,23.5,3,4,1,C. Processing capacity -15%
+2026-09,Claims Approval,3749.6455138298284,24.0,5,8,3,C. Processing capacity -15%
+2026-09,Document Verification,5346.774764588341,24.0,13,23,10,C. Processing capacity -15%
+2026-09,Medical Review,3749.6455138298284,24.0,11,18,7,C. Processing capacity -15%
+2026-09,Settlement,3449.673872723442,24.0,3,5,2,C. Processing capacity -15%
+2026-04,Claims Approval,2552.0354983757898,24.0,5,5,0,D. Intervention: completeness check at intake
+2026-04,Document Verification,3140.966767231742,24.0,13,12,-1,D. Intervention: completeness check at intake
+2026-04,Medical Review,2552.0354983757898,24.0,11,11,0,D. Intervention: completeness check at intake
+2026-04,Settlement,2347.872658505727,24.0,3,3,0,D. Intervention: completeness check at intake
+2026-05,Claims Approval,2800.519291217912,23.5,5,5,0,D. Intervention: completeness check at intake
+2026-05,Document Verification,3446.792973806661,23.5,13,13,0,D. Intervention: completeness check at intake
+2026-05,Medical Review,2800.519291217912,23.5,11,12,1,D. Intervention: completeness check at intake
+2026-05,Settlement,2576.477747920479,23.5,3,3,0,D. Intervention: completeness check at intake
+2026-06,Claims Approval,2935.978583067803,24.0,5,5,0,D. Intervention: completeness check at intake
+2026-06,Document Verification,3613.5121022372964,24.0,13,13,0,D. Intervention: completeness check at intake
+2026-06,Medical Review,2935.978583067803,24.0,11,12,1,D. Intervention: completeness check at intake
+2026-06,Settlement,2701.100296422379,24.0,3,3,0,D. Intervention: completeness check at intake
+2026-07,Claims Approval,3210.4295411129146,25.0,5,6,1,D. Intervention: completeness check at intake
+2026-07,Document Verification,3951.2978967543563,25.0,13,14,1,D. Intervention: completeness check at intake
+2026-07,Medical Review,3210.4295411129146,25.0,11,13,2,D. Intervention: completeness check at intake
+2026-07,Settlement,2953.5951778238814,25.0,3,4,1,D. Intervention: completeness check at intake
+2026-08,Claims Approval,3285.4257419362525,23.5,5,6,1,D. Intervention: completeness check at intake
+2026-08,Document Verification,4043.600913152311,23.5,13,15,2,D. Intervention: completeness check at intake
+2026-08,Medical Review,3285.4257419362525,23.5,11,14,3,D. Intervention: completeness check at intake
+2026-08,Settlement,3022.5916825813524,23.5,3,4,1,D. Intervention: completeness check at intake
+2026-09,Claims Approval,3749.6455138298284,24.0,5,7,2,D. Intervention: completeness check at intake
+2026-09,Document Verification,4614.948324713635,24.0,13,17,4,D. Intervention: completeness check at intake
+2026-09,Medical Review,3749.6455138298284,24.0,11,16,5,D. Intervention: completeness check at intake
+2026-09,Settlement,3449.673872723442,24.0,3,4,1,D. Intervention: completeness check at intake
+2026-04,Claims Approval,3062.4425980509477,24.0,5,6,1,E. +20% inflow with intervention
+2026-04,Document Verification,3769.16012067809,24.0,13,14,1,E. +20% inflow with intervention
+2026-04,Medical Review,3062.4425980509477,24.0,11,13,2,E. +20% inflow with intervention
+2026-04,Settlement,2817.447190206872,24.0,3,4,1,E. +20% inflow with intervention
+2026-05,Claims Approval,3360.623149461494,23.5,5,6,1,E. +20% inflow with intervention
+2026-05,Document Verification,4136.151568567993,23.5,13,15,2,E. +20% inflow with intervention
+2026-05,Medical Review,3360.623149461494,23.5,11,14,3,E. +20% inflow with intervention
+2026-05,Settlement,3091.7732975045747,23.5,3,4,1,E. +20% inflow with intervention
+2026-06,Claims Approval,3523.1742996813637,24.0,5,6,1,E. +20% inflow with intervention
+2026-06,Document Verification,4336.214522684755,24.0,13,16,3,E. +20% inflow with intervention
+2026-06,Medical Review,3523.1742996813637,24.0,11,15,4,E. +20% inflow with intervention
+2026-06,Settlement,3241.3203557068546,24.0,3,4,1,E. +20% inflow with intervention
+2026-07,Claims Approval,3852.515449335497,25.0,5,7,2,E. +20% inflow with intervention
+2026-07,Document Verification,4741.557476105228,25.0,13,16,3,E. +20% inflow with intervention
+2026-07,Medical Review,3852.515449335497,25.0,11,15,4,E. +20% inflow with intervention
+2026-07,Settlement,3544.3142133886577,25.0,3,4,1,E. +20% inflow with intervention
+2026-08,Claims Approval,3942.510890323503,23.5,5,7,2,E. +20% inflow with intervention
+2026-08,Document Verification,4852.321095782773,23.5,13,18,5,E. +20% inflow with intervention
+2026-08,Medical Review,3942.510890323503,23.5,11,17,6,E. +20% inflow with intervention
+2026-08,Settlement,3627.110019097623,23.5,3,5,2,E. +20% inflow with intervention
+2026-09,Claims Approval,4499.5746165957935,24.0,5,8,3,E. +20% inflow with intervention
+2026-09,Document Verification,5537.937989656362,24.0,13,20,7,E. +20% inflow with intervention
+2026-09,Medical Review,4499.5746165957935,24.0,11,19,8,E. +20% inflow with intervention
+2026-09,Settlement,4139.608647268131,24.0,3,5,2,E. +20% inflow with intervention

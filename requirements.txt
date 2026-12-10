@@ -1,0 +1,8 @@
+# Python 3.11+ (tested on 3.13). All free and open source.
+pandas>=2.2
+numpy>=1.26
+statsmodels>=0.14
+plotly>=5.20
+streamlit>=1.40
+matplotlib>=3.8
+google-genai>=1.0   # optional: only needed for the Gemini-powered AI assistant

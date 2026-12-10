@@ -1,0 +1,26 @@
+{
+  "staff": {
+    "Claims Approval": 5,
+    "Document Verification": 13,
+    "Medical Review": 11,
+    "Settlement": 3
+  },
+  "backlog": {
+    "Claims Approval": 0,
+    "Document Verification": 12,
+    "Medical Review": 0,
+    "Settlement": 0
+  },
+  "first_query_rate": 0.2768619084561676,
+  "queries_per_claim": 0.4181536074476338,
+  "p30_by_band": {
+    "0": 0.9987331286848902,
+    "1": 0.9081359816653934,
+    "2+": 0.29351145038167936
+  },
+  "days_by_band": {
+    "0": 13.259468884265758,
+    "1": 22.446757653140804,
+    "2+": 36.44184412384363
+  }
+}

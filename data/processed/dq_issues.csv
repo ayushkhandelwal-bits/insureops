@@ -1,0 +1,52 @@
+table,key,check,expected,actual,gap
+irdai_t66,2015-16|Direct|Reimbursement|Amount,roll-forward,895.7119809582364,43863.27780455086,42967.565823592624
+irdai_t66,2016-17|Direct|Only Cashless|Number,roll-forward,160206.0,160625.0,419.0
+irdai_t66,2016-17|Direct|Only Reimbursement|Number,roll-forward,56353.00000000006,56453.0,99.99999999994179
+irdai_t66,2016-17|Direct|Total|Number,roll-forward,219729.9999999996,220249.0,519.0000000004075
+irdai_t66,2016-17|Grand Total|Total|Number,roll-forward,1033319.0632000004,1033838.0632,518.9999999995343
+irdai_t66,2016-17|TPA|Total|Amount,roll-forward,360567.6222199255,235440.59666149053,-125127.02555843498
+irdai_t66,2018-19|Direct|Only Cashless|Number,roll-forward,375872.0,375870.0,-2.0
+irdai_t66,2018-19|Direct|Total|Number,roll-forward,504569.0,504567.0,-2.0
+irdai_t66,2018-19|Grand Total|Total|Number,roll-forward,1517239.1999999993,1517237.2,-1.999999999301508
+irdai_t66,2019-20|Direct|Only Cashless|Number,roll-forward,482791.0,482789.0,-2.0
+irdai_t66,2019-20|Direct|Only Reimbursement|Number,roll-forward,57976.0,57978.0,2.0
+irdai_t66,2019-20|Grand Total|Total|Number,roll-forward,1605722.0,1605724.0,2.0
+irdai_t66,2019-20|TPA|Only Cashless|Number,roll-forward,754259.0,754101.0,-158.0
+irdai_t66,2019-20|TPA|Only Reimbursement|Number,roll-forward,245526.0,245686.0,160.0
+irdai_t66,2019-20|TPA|Total|Number,roll-forward,1056470.0,1056472.0,2.0
+irdai_t66,2020-21|Direct|Benefit Based|Amount,roll-forward,27578.986787014033,30755.96918701404,3176.982400000008
+irdai_t66,2020-21|Direct|Both Cashless and Reimbursement|Amount,roll-forward,3720.821298900013,5090.230666300002,1369.4093673999887
+irdai_t66,2020-21|Direct|Only Cashless|Amount,roll-forward,92974.33706329501,120794.08426629512,27819.747203000108
+irdai_t66,2020-21|Direct|Only Reimbursement|Amount,roll-forward,76111.22583953902,94969.07860333918,18857.852763800154
+irdai_t66,2020-21|Direct|Total|Amount,roll-forward,200385.37098874757,251609.3627229483,51223.99173420074
+irdai_t66,2020-21|Grand Total|Total|Amount,roll-forward,510825.94234307157,565756.4570177721,54930.514674700564
+irdai_t66,2020-21|TPA|Both Cashless and Reimbursement|Amount,roll-forward,14826.625846800041,14984.301767400011,157.6759205999697
+irdai_t66,2020-21|TPA|Only Cashless|Amount,roll-forward,187808.59980364222,190311.4107306422,2502.810926999984
+irdai_t66,2020-21|TPA|Only Reimbursement|Amount,roll-forward,107318.57275388174,108364.60884678154,1046.036092899798
+irdai_t66,2020-21|TPA|Total|Amount,roll-forward,310440.5713543235,314147.09429482376,3706.52294050029
+irdai_t66,2022-23|Direct|Benefit Based|Amount,roll-forward,20091.845170889002,20093.843980889014,1.998810000011872
+irdai_t66,2022-23|Direct|Only Cashless|Amount,roll-forward,122284.55804023816,122283.3424389356,-1.215601302566938
+irdai_t66,2022-23|TPA|Both Cashless and Reimbursement|Number,roll-forward,10302.0,10299.0,-3.0
+irdai_t66,2022-23|TPA|Only Cashless|Number,roll-forward,972421.0,972413.0,-8.0
+irdai_t66,2022-23|TPA|Only Reimbursement|Number,roll-forward,267312.0,267323.0,11.0
+irdai_t66,2014-15->2015-16|Grand Total|Number,closing(t) = opening(t+1),649671.0,567455.0,-82216.0
+irdai_t66,2015-16->2016-17|Grand Total|Number,closing(t) = opening(t+1),708159.0,704549.0,-3610.0
+irdai_t66,2016-17->2017-18|Grand Total|Number,closing(t) = opening(t+1),1033838.0632,1013153.0632,-20685.0
+irdai_t66,2017-18->2018-19|Grand Total|Number,closing(t) = opening(t+1),1344419.0,1329817.0,-14602.0
+irdai_t66,2018-19->2019-20|Grand Total|Number,closing(t) = opening(t+1),1517237.2,1519349.0,2111.8000000000466
+irdai_t66,2019-20->2020-21|Grand Total|Number,closing(t) = opening(t+1),1605724.0,1605830.0,106.0
+irdai_t66,2020-21->2021-22|Grand Total|Number,closing(t) = opening(t+1),1473180.0,1473186.0,6.0
+irdai_t66,2021-22->2022-23|Grand Total|Number,closing(t) = opening(t+1),2005686.0,2005677.0,-9.0
+irdai_t66,2022-23->2023-24|Grand Total|Number,closing(t) = opening(t+1),1783509.0,1785458.0,1949.0
+irdai_t66,2015-16|Penal Interest,plausibility: penal interest <= 1% of paid,,24563.40236,
+irdai_t66,2021-22|Penal Interest,plausibility: penal interest <= 1% of paid,,102165.35267709188,
+irdai_t66,2022-23|Penal Interest,plausibility: penal interest <= 1% of paid,,299656.8847381701,
+irdai_t66,2024-25|Penal Interest,plausibility: penal interest <= 1% of paid,,2210296.1142373327,
+irdai_t53,General Insurers Total|2020-21,roll-forward,6851285.200000003,6873880.0,22594.79999999702
+irdai_t53,General Insurers Total|2022-23,roll-forward,17375375.0,17375378.0,3.0
+irdai_t53,General Insurers Total|2023-24,roll-forward,24727786.0,24728544.0,758.0
+irdai_t53,General Insurers Total|2024-25,roll-forward,30473715.0,30702120.0,228405.0
+irdai_t53,National Insurance Co. Ltd.|2023-24,roll-forward,392977.0,393734.0,757.0
+irdai_t53,The New India Assurance Co. Ltd.|2020-21,roll-forward,350999.0,373594.0,22595.0
+irdai_t53,The New India Assurance Co. Ltd.|2022-23,roll-forward,714139.0,714142.0,3.0
+irdai_t53,The New India Assurance Co. Ltd.|2024-25,roll-forward,434708.0,663113.0,228405.0
