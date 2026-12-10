@@ -5,6 +5,7 @@ import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
 
+import bootstrap  # noqa: F401  (adds src/ to the import path)
 import capacity_planning as cp
 from config import PROCESSED
 from ui import SERIES, badges, kpi, page, q, source, style
