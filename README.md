@@ -37,6 +37,13 @@ streamlit run app.py               # opens http://localhost:8501
 
 The repository holds the code, the IRDAI extracts (`data/raw`, `data/processed`) and the docs. The synthetic data (about 135 MB) and the SQLite database (about 200 MB) are **not** committed because they exceed GitHub's file limits; `run_pipeline.py` regenerates them in about two minutes, with a fixed random seed, so results match the docs.
 
+## Deploy on Streamlit Community Cloud (free)
+
+1. At https://share.streamlit.io, sign in with GitHub and choose **Create app**, then **Deploy a public app from GitHub**.
+2. Repository `ayushkhandelwal-bits/insureops`, branch `main`, main file `app.py`.
+3. Optional: under **Advanced settings > Secrets**, add `GEMINI_API_KEY = "your-key"`.
+4. Click **Deploy**. On the first visit the app runs `run_pipeline.py` itself (about 2 minutes, once per server start), then opens normally.
+
 ## Gemini key (optional, free)
 
 1. Create a key at Google AI Studio: https://aistudio.google.com/apikey
