@@ -3,6 +3,7 @@ import os
 import plotly.express as px
 import streamlit as st
 
+import bootstrap  # noqa: F401  (adds src/ to the import path)
 import ai_assistant as ai
 from ui import SERIES, badges, page, style
 

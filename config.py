@@ -11,6 +11,16 @@ if _env.exists():
         if "=" in _line and not _line.lstrip().startswith("#"):
             _k, _v = _line.split("=", 1)
             os.environ.setdefault(_k.strip(), _v.strip().strip('"').strip("'"))
+
+# On Streamlit Community Cloud, keys are set under the app's Settings > Secrets. Copy them into the environment.
+try:
+    import streamlit as _st
+    for _k in ("GEMINI_API_KEY", "GEMINI_MODEL"):
+        if _k in _st.secrets and not os.environ.get(_k):
+            os.environ[_k] = str(_st.secrets[_k])
+except Exception:  # no secrets file, or Streamlit not installed (pipeline scripts)
+    pass
+
 DB_PATH = ROOT / "database" / "insureops.db"
 PROCESSED = ROOT / "data" / "processed"
 

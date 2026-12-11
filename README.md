@@ -37,6 +37,13 @@ streamlit run app.py               # opens http://localhost:8501
 
 The repository holds the code, the IRDAI extracts (`data/raw`, `data/processed`) and the docs. The synthetic data (about 135 MB) and the SQLite database (about 200 MB) are **not** committed because they exceed GitHub's file limits; `run_pipeline.py` regenerates them in about two minutes, with a fixed random seed, so results match the docs.
 
+## Deploy on Streamlit Community Cloud (free)
+
+1. At https://share.streamlit.io, sign in with GitHub and choose **Create app**, then **Deploy a public app from GitHub**.
+2. Repository `ayushkhandelwal-bits/insureops`, branch `main`, main file `app.py`.
+3. Optional: under **Advanced settings > Secrets**, add `GEMINI_API_KEY = "your-key"`.
+4. Click **Deploy**. On the first visit the app runs `run_pipeline.py` itself (about 2 minutes, once per server start), then opens normally.
+
 ## Gemini key (optional, free)
 
 1. Create a key at Google AI Studio: https://aistudio.google.com/apikey
@@ -62,7 +69,7 @@ The key is read only from the environment. It is never written to code, logs or 
 ## Project structure
 
 ```
-app.py                 Streamlit entry point (st.navigation over pages/)
+app.py                 Streamlit entry point (st.navigation over views/)
 config.py              paths and settings; secrets from environment only
 run_pipeline.py        rebuilds everything from data/raw
 src/
@@ -77,7 +84,7 @@ src/
   sql_validator.py     SELECT-only allow-list, SQLite authorizer, row limit, timeout
   ai_assistant.py      out-of-scope check, Gemini/rules text-to-SQL, number grounding
   ui.py                shared styling and chart helpers
-pages/                 the 7 app pages
+views/                 the 7 app pages (not named pages/, so Streamlit never lists them on its own)
 tests/                 AI assistant test suite (python tests/test_ai_assistant.py)
 data/raw|processed|synthetic
 database/schema.sql, insureops.db

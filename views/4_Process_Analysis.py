@@ -2,6 +2,7 @@ import pandas as pd
 import plotly.express as px
 import streamlit as st
 
+import bootstrap  # noqa: F401  (adds src/ to the import path)
 import analytics as a
 from ui import SERIES, kpi, page, source, style
 
