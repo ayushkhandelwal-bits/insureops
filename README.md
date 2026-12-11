@@ -69,7 +69,7 @@ The key is read only from the environment. It is never written to code, logs or 
 ## Project structure
 
 ```
-app.py                 Streamlit entry point (st.navigation over pages/)
+app.py                 Streamlit entry point (st.navigation over views/)
 config.py              paths and settings; secrets from environment only
 run_pipeline.py        rebuilds everything from data/raw
 src/
@@ -84,7 +84,7 @@ src/
   sql_validator.py     SELECT-only allow-list, SQLite authorizer, row limit, timeout
   ai_assistant.py      out-of-scope check, Gemini/rules text-to-SQL, number grounding
   ui.py                shared styling and chart helpers
-pages/                 the 7 app pages
+views/                 the 7 app pages (not named pages/, so Streamlit never lists them on its own)
 tests/                 AI assistant test suite (python tests/test_ai_assistant.py)
 data/raw|processed|synthetic
 database/schema.sql, insureops.db
